@@ -22,12 +22,7 @@ export function About() {
           <Reveal delay={150}>
             <div className="glass flex h-full flex-col justify-between gap-8 rounded-3xl p-7">
               <p className="text-pretty leading-relaxed text-muted-foreground">
-                I am a Full-Stack Developer. My passion for development stems
-                from the ability to transform complex logic into
-                production-ready web applications that solve real-world
-                problems. I specialize in building clean, scalable systems
-                using Next.js, TypeScript, and Prisma, with a strong focus on
-                clean architecture and performance.
+                I don't just write code; I build infrastructure. Zero corporate fluff, just production-ready architecture designed to survive heavy traffic. Main stack: Next.js + TypeScript + Prisma. Form follows function. Performance is non-negotiable.
               </p>
               <dl className="grid grid-cols-3 gap-4 border-t border-border pt-6 font-mono text-xs">
                 <div>
