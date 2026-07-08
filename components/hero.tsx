@@ -14,7 +14,7 @@ export function Hero() {
 
       <div className="mx-auto w-full max-w-6xl">
         <p className="animate-rise mb-6 font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground">
-          Arman Gacheyan — Full-Stack Developer, 19
+          chArman
         </p>
 
         <h1 className="animate-rise text-balance font-sans text-[17vw] font-black uppercase leading-[0.85] tracking-tighter sm:text-[13vw] lg:text-[10rem]">
