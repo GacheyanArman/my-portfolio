@@ -13,7 +13,7 @@ export function Footer() {
       <div className="mx-auto max-w-6xl">
         <Reveal>
           <p className="mb-10 font-mono text-xs uppercase tracking-[0.3em] text-primary">
-            04 — Say hi
+            05 — Say hi
           </p>
         </Reveal>
 
